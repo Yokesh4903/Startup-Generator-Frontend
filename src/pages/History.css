@@ -1,0 +1,47 @@
+.history-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    color:white;
+
+}
+
+.history-card h2{
+
+    margin-bottom:10px;
+
+}
+
+.history-card p{
+
+    color:#CBD5E1;
+
+    margin-bottom:15px;
+
+}
+
+.history-card button{
+
+    border:none;
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
